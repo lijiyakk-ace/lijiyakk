@@ -5,7 +5,7 @@ I'm a tech enthusiast and software developer building scalable web applications,
 ---
 
 ### 🚀 Featured Projects
-- **[inventory-saas](https://github.com)** – A multi-tenant SaaS inventory management application built with Node.js and PostgreSQL using schema-based data isolation.
+- **[inventory-saas]([https://github.com](https://github.com/lijiyakk-ace/inventory-saas.git))** – A multi-tenant SaaS inventory management application built with Node.js and PostgreSQL using schema-based data isolation.
 - **[python_programs](https://github.com)** – A collection of Python scripts and programming exercises.
 - **[lijiyakk-ace.github.io](https://github.com)** – Personal web project built with PHP.
 
